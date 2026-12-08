@@ -48,7 +48,6 @@ public class Solution {
                 temp.next = temp.next.next;
             }
         }
-
         Node current = head;
         while (current != null) {
             System.out.print(current.data);
