@@ -30,6 +30,5 @@ public class Solution {
             System.out.print(temp.data + " ");
             temp = temp.next;
         }
-        sc.close();
     }
 }
